@@ -1,0 +1,255 @@
+/* =========================
+   MOBILE NAVIGATION
+========================= */
+
+.mobile-nav {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  /* Hide Desktop Navigation */
+  .nav-links,
+  .desktop-btn {
+    display: none;
+  }
+
+  /* Mobile Nav Container */
+  .mobile-nav {
+    display: block;
+    position: relative;
+  }
+
+  /* Hamburger */
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    z-index: 1001;
+    position: relative;
+  }
+
+  .hamburger span {
+    width: 28px;
+    height: 3px;
+    background: var(--txt-clr);
+    border-radius: 5px;
+    transition: 0.3s ease;
+  }
+
+  /* Hamburger Animation */
+
+  .hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translateY(11px);
+  }
+
+  .hamburger.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translateY(-11px);
+  }
+
+  /* Mobile Menu */
+
+  .mobile-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+
+    width: 260px;
+    height: 100vh;
+
+    background: var(--bg-clr);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 40px;
+
+    transition: 0.4s ease;
+    z-index: 1000;
+  }
+
+  .mobile-menu.active {
+    right: 0;
+  }
+
+  /* Mobile Links */
+
+  .mobile-links {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .mobile-links a {
+    color: var(--txt-clr);
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s ease;
+  }
+
+  .mobile-links a:hover {
+    color: var(--prmry-clr);
+  }
+
+  /* Mobile Button */
+
+  .mobile-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .mobile-contact-btn {
+    border: 2px solid var(--prmry-clr);
+    padding: 12px 18px;
+    color: var(--txt-clr);
+    border-radius: 8px;
+    font-weight: 600;
+  }
+
+  .mobile-cv-btn {
+    border: 2px solid var(--prmry-clr);
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+  }
+
+  .mobile-cv-btn a {
+    color: var(--txt-clr);
+  }
+
+  .mobile-contact-btn:hover,
+  .mobile-cv-btn:hover {
+    background-color: var(--accnt-clr);
+    transition: all 0.3s ease;
+  }
+
+  .mobile-contact-btn,
+  .mobile-cv-btn {
+    text-transform: uppercase;
+  }
+
+  .hero-section {
+    flex-direction: column-reverse;
+    text-align: center;
+    margin: 5vh 4vw;
+    gap: 40px;
+  }
+
+  .txt-container {
+    /* border: 1px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* text-align: center; */
+  }
+
+  .txt-title h1,
+  .txt-title h2,
+  .txt-title p {
+    text-align: center;
+  }
+
+  .txt-title h1 {
+    white-space: normal;
+    border-right: none;
+    animation: none;
+    width: 100%;
+    /* border: 1px solid red; */
+  }
+
+  .img-container img {
+    max-width: 280px;
+  }
+
+  .floating-icons {
+    display: none;
+  }
+
+  .container {
+    display: none;
+  }
+
+  .about-section {
+    flex-direction: column;
+    text-align: center;
+    gap: 50px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .floating-card {
+    display: none;
+  }
+
+  .about-img img {
+    max-width: 300px;
+  }
+
+  #services {
+    padding: 80px 5%;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-heading {
+    margin-bottom: 50px;
+  }
+
+  .service-card {
+    padding: 28px;
+  }
+
+  .service-card h3 {
+    font-size: 22px;
+  }
+
+  .services-heading p,
+  .service-card p {
+    font-size: 16px;
+  }
+
+  #projects {
+    padding: 80px 5%;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-heading p {
+    font-size: 16px;
+  }
+
+  .project-card {
+    padding: 28px;
+  }
+
+  .project-card h3 {
+    font-size: 20px;
+  }
+
+  .project-image,
+  .project-slideshow {
+    height: 160px;
+  }
+}

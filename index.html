@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/mediaqueries.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <title>My Porfolio</title>
+</head>
+<body>
+  <header>
+    <nav class="navheadbar">
+      <h2 class="logo title">My Port<span>folio</span></h2>
+      
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#service">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+      </ul>
+
+      
+
+      <button class="nav-btn btn desktop-btn" onclick="location.href='#contact'">
+        <svg width="140px" height="77px" viewBox="0 0 180 60" class="border">
+          <polyline points="179,1 179,59 1,59 1,1 179,1" class="bg-line" />
+          <polyline points="179,1 179,59 1,59 1,1 179,1" class="hl-line" />
+        </svg>
+        <span>Contact Me</span>
+      </button>
+
+      <!-- MOBILE NAV -->
+<div class="mobile-nav">
+
+  <!-- Hamburger -->
+  <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+
+    <ul class="mobile-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#service">Services</a></li>
+      <li><a href="#projects">Projects</a></li>
+    </ul>
+    <ul>
+      <li class="mobile-btn">
+            <button class="mobile-contact-btn btn" onclick="location.href='#contact'">
+              Contact Me
+            </button>
+
+            <button class="mobile-cv-btn btn">
+              <a href="/assets/Curriculum Vitae.pdf">Download CV</a>
+            </button>
+
+          </li>
+    </ul>
+  </div>
+
+</div>
+    </nav>
+  </header>
+    <section id="home">
+      <div class="hero-section">
+        <div class="txt-container">
+          <div class="txt-title">
+            <h2>Hi I'm</h2>
+            <h1 class="title">Aeron Surban</h1>
+            <p>“Aspiring <span>VA</span> & <span>Frontend </span> Developer building skills in organization, support, and web design.”</p>
+          </div>
+          <div class="container">
+      <a href="/assets/Curriculum Vitae.pdf" download class="outer">
+        <span class="rotating-ring"></span>
+        <span class="center">
+          DOWNLOAD CV
+        </span>
+      </a>
+        </div>  
+      </div>
+      <div class="img-container">
+        <img src="/assets/about-img.png" alt="profile img">
+        <div class="floating-icons">
+  <span class="icon html">HTML</span>
+  <span class="icon css">CSS</span>
+  <span class="icon js">JS</span>
+  <span class="icon va">VA</span>
+</div>
+      </div>
+    </section>
+    <section id="about">
+  <div class="about-section">
+
+    <!-- Left Side -->
+    <div class="about-img">
+      <img src="/assets/profile-img.png" alt="About Image">
+
+      <div class="floating-card card1">
+        Frontend Dev
+      </div>
+
+      <div class="floating-card card2">
+        Virtual Assistant
+      </div>
+    </div>
+
+    <!-- Right Side -->
+    <div class="about-content">
+      <span class="section-tag">ABOUT ME</span>
+
+      <h2>
+        Passionate About Building Clean Digital Experiences
+      </h2>
+
+      <p>
+        I’m an aspiring Virtual Assistant and Frontend Developer focused on
+        building responsive websites and providing organized digital support.
+        I enjoy learning modern tools and creating efficient solutions that
+        help businesses grow.
+      </p>
+
+      <!-- Skills -->
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <h3>Frontend Development</h3>
+          <p>Responsive websites using HTML, CSS, and JavaScript.</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Virtual Assistance</h3>
+          <p>Email management, organization, scheduling, and support tasks.</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>UI Design</h3>
+          <p>Creating clean, modern layouts with user-friendly design.</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Fast Learner</h3>
+          <p>Continuously improving technical and administrative skills.</p>
+        </div>
+
+      </div>
+
+      <a href="#contact" class="about-btn">Let’s Connect</a>
+
+    </div>
+
+  </div>
+</section>
+  <section id="services">
+  <div class="services-container">
+
+    <div class="services-heading">
+      <span class="section-tag title">SERVICES</span>
+      <h2>What I Can Offer</h2>
+      <p>
+        Combining frontend development and virtual assistance to help
+        businesses build modern digital experiences and stay organized.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- Service Card 1 -->
+      <div class="service-card">
+
+        <h3 class="title">Frontend Development</h3>
+
+        <p>
+          Building responsive and modern websites using clean and
+          user-friendly frontend design.
+        </p>
+
+        <div class="service-tools">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+      </div>
+
+      <!-- Service Card 2 -->
+      <div class="service-card">
+
+        <h3 class="title">Virtual Assistance</h3>
+
+        <p>
+          Assisting with administrative tasks, organization, scheduling,
+          and digital support.
+        </p>
+
+        <div class="service-tools">
+          <span>Google Workspace</span>
+          <span>Notion</span>
+          <span>Canva</span>
+        </div>
+      </div>
+
+      <!-- Service Card 3 -->
+      <div class="service-card">
+
+        <h3 class="title">UI / Web Design</h3>
+
+        <p>
+          Designing clean layouts and modern interfaces focused on user
+          experience and accessibility.
+        </p>
+
+        <div class="service-tools">
+          <span>Canva</span>
+          <span>Responsive Design</span>
+          <span>UI Design</span>
+        </div>
+      </div>
+
+      <!-- Service Card 4 -->
+      <div class="service-card">
+
+        <h3 class="title">Social Media Support</h3>
+
+        <p>
+          Helping manage digital content, basic graphics, and organized
+          social media support tasks.
+        </p>
+
+        <div class="service-tools">
+          <span>Canva</span>
+          <span>Content Support</span>
+          <span>Scheduling</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section id="projects">
+  <div class="projects-container">
+
+    <div class="projects-heading">
+      <span class="section-tag">PROJECTS</span>
+      <h2>Featured Work</h2>
+      <p>
+        A showcase of my work as an aspiring Frontend Developer and Virtual Assistant.
+      </p>
+    </div>
+
+    <div class="projects-grid">
+
+      <a
+        href="https://axisgym.netlify.app"
+        class="project-card"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+
+        <div class="project-image">
+          <img src="/assets/Landing-page.PNG" alt="Gym Landing Page Preview">
+        </div>
+
+        <h3>Gym Landing Page Website</h3>
+
+        <p>
+          A modern and responsive landing page for a fitness gym, designed to
+          showcase services, membership plans, and motivate user engagement.
+          Built with a clean UI and mobile-first approach.
+        </p>
+
+        <div class="project-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+
+      </a>
+
+      <!-- PROJECT 2 (VA Project) -->
+      <a
+  href="https://canva.link/l3oz8d4v0zp83yo"
+  class="project-card"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+
+  <!-- SLIDESHOW -->
+  <div class="project-slideshow">
+
+    <img src="/assets/coffe-shop (1).png" class="slide slide1" alt="Canva Design 1">
+    <img src="/assets/coffe-shop (2).png" class="slide slide2" alt="Canva Design 2">
+    <img src="/assets/coffe-shop (5).png" class="slide slide3" alt="Canva Design 3">
+
+  </div>
+
+  <h3>Canva Template Designs Showcase</h3>
+
+  <p>
+    A collection of clean and modern Canva templates for social media,
+    branding, and content creation. Focused on visual consistency and engagement.
+  </p>
+
+  <div class="project-tags">
+    <span>Canva</span>
+    <span>Social Media</span>
+    <span>Design</span>
+  </div>
+
+</a>
+
+    </div>
+  </div>
+</section>
+<section class="contact" id="contact">
+  <div class="contact-container">
+
+    <!-- LEFT INFO -->
+    <div class="contact-left">
+      <h2>Let’s Work Together</h2>
+      <p>
+        Got a project, idea, or opportunity? Send me a message and I’ll respond as soon as possible.
+      </p>
+
+      <div class="contact-info">
+        <p>aeronsurban025@gmail.com</p>
+        <p>Davao City, Philippines</p>
+      </div>
+    </div>
+
+    <!-- FORM -->
+    <form class="contact-form" id="contactForm">
+
+      <div class="form-group">
+        <input type="text" name="name" id="name" required placeholder=" " />
+        <label for="name">Your Name</label>
+      </div>
+
+      <div class="form-group">
+        <input type="email" name="email" id="email" required placeholder=" " />
+        <label for="email">Your Email</label>
+      </div>
+
+      <div class="form-group">
+        <textarea name="message" id="message" rows="6" required placeholder=" "></textarea>
+        <label for="message">Your Message</label>
+      </div>
+
+      <button type="submit" id="submitBtn">Send Message</button>
+
+      <p class="form-status" id="status"></p>
+
+    </form>
+
+  </div>
+</section>
+  <script src="/script.js"></script>
+</body>
+</html>
